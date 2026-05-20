@@ -1,0 +1,14 @@
+CLAUDE.md
+
+#  arquivos de sistema (ruído de OS e editores)
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+
+# exportações temporárias
+**/draft-*
+**/temp-*
